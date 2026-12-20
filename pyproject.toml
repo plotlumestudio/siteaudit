@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siteaudit"
+version = "0.1.0"
+description = "Check a website for broken navigation links, pages that promise a form and have none, and the contact email that is actually publishable"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Plotlume Studio" }]
+keywords = ["audit", "links", "forms", "email", "cli", "seo"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+[project.scripts]
+siteaudit = "siteaudit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["siteaudit*"]

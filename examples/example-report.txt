@@ -1,0 +1,12 @@
+siteaudit 0.1.0
+http://127.0.0.1:35771  200  'Desert Peak Tree Care'
+  links    5 checked, 2 broken
+    broken   'Services' -> http://127.0.0.1:35771/services.html
+             HTTP 404
+    broken   'Gallery' -> http://127.0.0.1:35771/gallery.html
+             soft 404 (title: 'Page Not Found')
+  forms    2 contact pages checked, 1 with no form
+    no form  'Contact Us' -> http://127.0.0.1:35771/contact.html
+  email    info@desertpeak.example (plain)
+  email    office@desertpeak.example (cloudflare)
+  verdict  2 broken links, 1 page promising a form with none
